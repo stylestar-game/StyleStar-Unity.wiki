@@ -14,7 +14,7 @@ You’ve just finished installing ChedSSF. Now let’s initialize your song file
 3. Open ChedSSF, and select __File → Chart Properties__
 4. Input the title, artist, and notes designer (That’s you), and locate the sound file you just added
 5. Set the offset (timing of the first beat)
-   * You can easily find the offset using ArrowVortex’s “Find BPM” function.
+   * You can easily find the offset using [ArrowVortex’s](https://arrowvortex.ddrnl.com/ "Download") “Find BPM” function.
 6. Save (Ctrl+S) a CHS file in the song folder
    * This CHS file is like a blueprint for your chart. If you delete this, you can no longer edit the chart.
 
