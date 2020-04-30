@@ -12,7 +12,7 @@ Ched is a chart editor for Chunithm style charts, and the modification thereof m
    * You may run StyleStar at this point, but because there are no song files, you will only get an error screen.
 3. In the ``StyleStar`` folder you just made, create a ``Songs`` folder
 4. Add song data to the ``Songs`` folder as subdirectories
-   * Your final directory should look like this.
+   * Your final directory should look like this.\
     :open_file_folder: StyleStar\
     ├:video_game: StyleStar.exe\
     ├:file_folder: MonoBleedingEdge\
