@@ -31,6 +31,8 @@ Each SSF file should contain the following lines of metadata at minimum.
 * `#HISPEED 00`
     * These are lines automatically added by Ched, and it does absolutely nothing with StyleStar. It is safe to remove these.
 
+In addition, there are song-level metadata that should be included in the SSI file.
+
 ## BPM definitions and changes
 BPM changes are defined by defining up to 1295 unique BPMs, and changing the tempo by reference.
 
