@@ -1,4 +1,4 @@
-Welcome to the StyleStar-Unity wiki!\
-Get started by going to the get started page in the sidebar.\
-[[You speak English.|Getting Started(EN)]]\
-[[日本語を話します。|はじめに（日本語）]]
+![Welcome to StyleStar Wiki.](https://cdn.discordapp.com/attachments/577418451153584148/711773010977357846/stylestar_wiki.png)
+
+* [[English|EN: Getting Started]]
+* [[日本語|JA: はじめに]]
