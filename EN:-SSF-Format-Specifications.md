@@ -67,15 +67,13 @@ where:
 * ``m`` = measure number, starting from 0
 * ``ttt`` = [ticks](#Timing)
 * ``nnn`` = note data
-Leading zeros are not strictly required, but suggested stylistically.
+* Leading zeros are not strictly required, but suggested stylistically.
 * ``ttt`` should be in ascending order, though it is not required.
-
-Empty measures can be skipped.
-
-Measures do not need to be in chronological order (but probably should be).
+* Empty measures can be skipped.
+* Measures do not need to be in chronological order (but probably should be).
 
 ### Note data
-Notes can be defined on the same line as ``ttt``, as follows:
+Notes can be defined after the tick number, as follows:
 
 Note classes 0 and 1 (Taps) are defined as:
 ``clw``
@@ -89,7 +87,7 @@ Note classes 2 and 3 (Downs and Jumps) do not require ``l`` and ``w``. Half-widt
 Note classes 4 and above (Holds, Slides, and Skids) require ID numbers. Notes requiring ID numbers are defined as:
 ``cilw``
 where:
-``c`` = note class, in hex
+``c`` = note class
 ``i`` = note ID (in base36)
 ``l`` = lane (starting from the left at 0, in hex)
 ``w`` = note width (in number of lanes - 1, in hex)
@@ -97,7 +95,7 @@ where:
 Complex Skid Waypoints and Complex Skid Ends require two lane and note widths:
 ``cilwLW``
 where:
-``c`` = note class, in hex
+``c`` = note class
 ``i`` = note ID (in base36)
 ``l`` = starting lane (starting from the left at 0, in hex)
 ``w`` = starting note width (in number of lanes - 1, in hex)
@@ -109,16 +107,16 @@ Simple Skid Waypoints and Simple Skid Ends take only the ending lane and note wi
 ### List of note classes
 0 = Left Step
 1 = Right Step
-2 = Jump (Lane and width are unnecessary)
-3 = Down (Lane and Width are unnecessary)
+2 = Jump
+3 = Down
 4 = Left Hold/Slide Start
 5 = Right Hold/Slide Start
 6 = Slide Waypoint (side determined by matching ID)
 7 = Hold/Slide End (side determined by matching ID)
 8 = Simple Skid Waypoint (side determined by matching ID)
 9 = Complex Skid Waypoint (side determined by matching ID)
-A = Simple Skid End
-B = Complex Skid End
+A = Simple Skid End (side determined by matching ID)
+B = Complex Skid End (side determined by matching ID)
 
 ## Sample
 ### Taps
@@ -138,7 +136,7 @@ B = Complex Skid End
 096:4X24, // left hold start, ID "X", col 2, width 5
 144:7X43, // hold end, ID "X", col 4, width 4
 ```
-### Waypoints 2 and Down
+### Skids and Down
 ![](https://lh3.googleusercontent.com/D0gEnQqWxmLyHP7dCqUe_whtbMctmoMG7h1yE34ifoFG2LuW9z9kOf3JGVg2ZrPNUcid5GnfnksN)
 ```
 000
@@ -147,7 +145,7 @@ B = Complex Skid End
 096:9X4324,9Y8394,
 144:7X24,  7Y94,   3
 ```
-### Waypoints 3
+### Simple Skids
 ![](https://lh3.googleusercontent.com/VuedmVmZ1u3YkmVQzJbPvecu2B5ka7dPTuglZm3fU5zLcsFtyweK1f-rcHCk-hWn2mZaGpiXvWv6)
 ```
 000 // using simple
@@ -164,7 +162,7 @@ or
 096:BX64A4,5Y24,
 144:       9Y2464,
 ```
-### Waypoints 4 and Jump
+### Slides and Jump
 ![](https://lh3.googleusercontent.com/TiYuy5Shn8Y2ksX81y9tam40tScMtPsUQHiZ2Z81E8cTx7HovftIqnPj0ff9nHQc4pKzSTZjEEBP)
 Waypoints shown for clarity.
 ```
@@ -173,4 +171,4 @@ Waypoints shown for clarity.
 024:6X64,
 048:6X84,
 096:6X94,
-144:7X94,7Y24,2, // ups should NOT implicitly end holds
+144:7X94,7Y24,2, // jumps should NOT implicitly end holds
