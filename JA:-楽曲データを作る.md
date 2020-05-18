@@ -32,11 +32,11 @@
 　└:open_file_folder: 楽曲\
 　　├:musical_note: * 音源.OGG (MP3, WAV)\
 　　├:pencil: * プロジェクト.CHS\
-　　├:notebook_with_decorative_cover: * 譜面.SSF\
+　　├:notebook_with_decorative_cover: * [譜面.SSF](./JA:-SSF形式の仕様)\
 　　├:framed_picture: ジャケット.PNG (JPG)\
 　　├:framed_picture: タイトルカード.PNG\
 　　├:framed_picture: アーティストカード.PNG\
-　　└:bookmark_tabs: メタデータ.SSI\
+　　└:bookmark_tabs: [メタデータ.SSI](./JA:-SSI形式の仕様)\
 \* 必須
 
-一つの曲に複数の譜面を入れるには、SSIファイルが必要ですが、これはまた違うところで説明します。
+一つの曲に複数の譜面を入れるには、SSIファイルが必要ですが、これは[また違うところ](./JA:-SSI形式の仕様)で説明します。
