@@ -40,4 +40,4 @@ You can start writing your chart. In order to make StyleStar read the chart, you
 　　└:bookmark_tabs: [metadata.SSI](./EN:-SSI-Format-Specifications)\
 \* required
 
-To add multiple charts to one song, you need an SSI file, but this will be explained on another occasion.
+To add multiple charts to one song, you need an SSI file, but this will be explained [on another occasion](./EN:-SSI-Format-Specifications).
