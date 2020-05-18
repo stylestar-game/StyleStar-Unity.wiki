@@ -33,11 +33,11 @@ You can start writing your chart. In order to make StyleStar read the chart, you
 　└:open_file_folder: Song\
 　　├:musical_note: * song.OGG (MP3, WAV)\
 　　├:pencil: * project.CHS\
-　　├:notebook_with_decorative_cover: * song.SSF\
+　　├:notebook_with_decorative_cover: * [song.SSF](./EN:-SSF-Format-Specifications)\
 　　├:framed_picture: jacket.PNG (JPG)\
 　　├:framed_picture: title card.PNG\
 　　├:framed_picture: artist card.PNG\
-　　└:bookmark_tabs: metadata.SSI\
+　　└:bookmark_tabs: [metadata.SSI](./EN:-SSI-Format-Specifications)\
 \* required
 
 To add multiple charts to one song, you need an SSI file, but this will be explained on another occasion.
