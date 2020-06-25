@@ -8,7 +8,7 @@ SSF files are timed in measures and ticks.
 
 Measures are defined as 4 beats.
 
-Ticks are defined as 1/192nd of a measure, which equals 1/48th of a beat.
+Ticks are defined as 1/192nd of a measure, which equals 1/48th of a beat. (This is equivalent to StepMania’s system.)
 
 Both measures and ticks must be an integer.
 
