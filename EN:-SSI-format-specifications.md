@@ -1,3 +1,5 @@
+> [[English|EN: SSI format specifications]] • [[日本語|JA: SSI形式の仕様]]
+
 # StyleStar Info (.SSI) Format Specifications
 
 The SSI file contains song-specific metadata that should be common between individual charts.
