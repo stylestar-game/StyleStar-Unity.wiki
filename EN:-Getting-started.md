@@ -1,4 +1,4 @@
-# Getting Started (EN)
+# Getting started
 
 ## What is StyleStar?
 StyleStar is a software with which to watch (and eventually, play) Dance Rush style stepcharts. The current goal is to accurately reproduce official game mechanics and functionality, and add more useful functions on top.
