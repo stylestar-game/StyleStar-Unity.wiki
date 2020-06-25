@@ -19,7 +19,7 @@ The SSI file contains song-specific metadata that should be common between indiv
 * `#COLORFORE #ffffff`
 * `#COLORBACK #202542`
 * `#COLORACCENT #f94f8e`
-    * Song-specific colors. Recolors certain game elements.
+    * [[Song-specific colors|EN: Song colors]]. Recolors certain game elements.
 * `#TITLECARD "title.png"`
     * If present, replaces the default title text in the menu with an image. Must be 312×96px.
 * `#ARTISTCARD "artist.png"`
