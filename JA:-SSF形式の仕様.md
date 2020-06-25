@@ -1,3 +1,5 @@
+> [[English|EN: SSF format specifications]] • [[日本語|JA: SSF形式の仕様]]
+
 # StyleStar File (.SSF) 形式の仕様 v1.0
 
 ## コメント
