@@ -1,4 +1,4 @@
-# Specifications of song colors
+> [[English|EN: Song colors]] • [[日本語|JA: 楽曲のイメージカラー]]
 
 ## Example of using song colors
 
