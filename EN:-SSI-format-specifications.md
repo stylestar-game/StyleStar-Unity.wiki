@@ -16,9 +16,9 @@ The SSI file contains song-specific metadata that should be common between indiv
     * **Required:** The timing of the first beat, in seconds. Set to positive to delay the first beat.
 * `#JACKET "jacket.png"`
     * The album art.
-* `#COLORFORE #ffffff`
-* `#COLORBACK #202542`
-* `#COLORACCENT #f94f8e`
+* `#COLORFORE #f9508f`
+* `#COLORBACK #212442`
+* `#COLORACCENT #5fdcfb`
     * [[Song-specific colors|EN: Song colors]]. Recolors certain game elements.
 * `#TITLECARD "title.png"`
     * If present, replaces the default title text in the menu with an image. Must be 312×96px.
