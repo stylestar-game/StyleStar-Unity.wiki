@@ -16,10 +16,10 @@ SSIファイルは、曲についてのメタデータを、譜面同士で共�
     * **必須** 一拍目のタイミング。単位は秒。一拍目を遅らせるには正の値を設定。
 * `#JACKET "jacket.png"`
     * アルバムアート。
-* `#COLORFORE #ffffff`
-* `#COLORBACK #202542`
-* `#COLORACCENT #f94f8e`
-    * [[曲のイメージカラー|JA: 楽曲のイメージカラー]]。ゲームの要素を色替えできます。（FORE=前景、BACK=背景、ACCENT=アクセント）
+* `#COLORFORE #f9508f`
+* `#COLORBACK #212442`
+* `#COLORACCENT #5fdcfb`
+    * [[曲のイメージカラー|JA: 楽曲のイメージカラー]]。ゲームの要素を色替えできます。（COLORFORE=前景、COLORBACK=背景、COLORACCENT=アクセント）
 * `#TITLECARD "title.png"`
     * 定義された場合、タイトルのテキストを画像に差し替える。312×96px。
 * `#ARTISTCARD "artist.png"`
