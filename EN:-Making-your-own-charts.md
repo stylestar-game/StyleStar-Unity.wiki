@@ -1,3 +1,5 @@
+> [[English|EN: Making your own charts]] • [[日本語|JA: 楽曲データを作る]]
+
 # How do I *make* my own song data?
 First, install ChedSSF.
 
