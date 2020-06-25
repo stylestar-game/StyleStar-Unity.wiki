@@ -1,3 +1,5 @@
+> [[English|EN: Getting Started]] • [[日本語|JA: はじめに]]
+
 ## StyleStarとは？
 StyleStarは、DANCERUSH風の譜面を閲覧（将来的にはプレイ）できるソフトです。現在の目標は、DANCERUSH公式の仕様や機能を忠実に再現した上、新しい便利な機能を追加することです。
 
