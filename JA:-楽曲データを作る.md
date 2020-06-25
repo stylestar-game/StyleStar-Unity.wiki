@@ -1,3 +1,5 @@
+> [[English|EN: Making your own charts]] • [[日本語|JA: 楽曲データを作る]]
+
 # 楽曲データはどうやって作るの？
 まずはChedSSFをインストールします。
 
