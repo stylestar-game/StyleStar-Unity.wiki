@@ -1,3 +1,5 @@
+> [[English|EN: SSI format specifications]] • [[日本語|JA: SSI形式の仕様]]
+
 # StyleStar Info (.SSI) 形式の仕様
 
 SSIファイルは、曲についてのメタデータを、譜面同士で共有できるように定義します。
