@@ -19,7 +19,7 @@ SSIファイルは、曲についてのメタデータを、譜面同士で共�
 * `#COLORFORE #ffffff`
 * `#COLORBACK #202542`
 * `#COLORACCENT #f94f8e`
-    * 曲のイメージカラー。ゲームの要素を色替えできます。（FORE=前景、BACK=背景、ACCENT=アクセント）
+    * [[曲のイメージカラー|JA: 楽曲のイメージカラー]]。ゲームの要素を色替えできます。（FORE=前景、BACK=背景、ACCENT=アクセント）
 * `#TITLECARD "title.png"`
     * 定義された場合、タイトルのテキストを画像に差し替える。312×96px。
 * `#ARTISTCARD "artist.png"`
