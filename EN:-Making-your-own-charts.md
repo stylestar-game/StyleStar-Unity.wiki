@@ -22,7 +22,7 @@ You’ve just finished installing ChedSSF. Now let’s initialize your song file
 
 You can start writing your chart. In order to make StyleStar read the chart, you need to export it.
 
-> See also: **[[EN: How to Use ChedSSF]]**, **[[EN: Charting Guidelines]]**
+> **See also** [[EN: How to Use ChedSSF]], [[EN: Charting Guidelines]]
 
 ## How to export song data
 1. Select __File → Export__
