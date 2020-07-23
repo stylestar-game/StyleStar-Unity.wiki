@@ -96,3 +96,11 @@ In StyleStar, they look like this:
 ### Half Time and Double Time
 
 A pattern that appears at half and double the normal speed, respectively. Used, for example, as in “HT RM” or “DT XO”.
+
+## Miscellaneous
+
+### Style Level (SL)
+
+StyleStar rates difficulties of charts using SL. SL1 to SL9 are equivalent to DANCERUSH's Lv1 to Lv9. SL10 to SL15 are equivalent to different tiers of DANCERUSH's Lv10.
+
+![](https://cdn.discordapp.com/attachments/577901638614908959/735716956052914176/StyleLevel.png)
