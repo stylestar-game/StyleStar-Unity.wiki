@@ -3,8 +3,12 @@
 ## StyleStarとは？
 StyleStarは、DANCERUSH風の譜面を閲覧（将来的にはプレイ）できるソフトです。現在の目標は、DANCERUSH公式の仕様や機能を忠実に再現した上、新しい便利な機能を追加することです。
 
+> **関連記事** [[JA: StyleStar用語一覧]]
+
 ## ChedSSFとは？
 Chedは、チュウニズム風譜面を作成できるエディターで、そのプログラムをStyleStar用に改造したのがChedSSFです。公式Discordサーバーでは、ChedSSFのことをただ「Ched」と呼ぶことがしばしばあります。
+
+> **関連記事** [[JA: ChedSSFの使い方]]
 
 ## インストールの方法
 1. StyleStarのアーカイブを、Discordサーバーの #releases チャンネルからダウンロードする：https://discord.gg/sZ2jJKE
