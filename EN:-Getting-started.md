@@ -3,8 +3,12 @@
 ## What is StyleStar?
 StyleStar is a software with which to watch (and eventually, play) Dance Rush style stepcharts. The current goal is to accurately reproduce official game mechanics and functionality, and add more useful functions on top.
 
+> **See also** [[EN: StyleStar glossary]]
+
 ## What is ChedSSF?
 Ched is a chart editor for Chunithm style charts, and the modification thereof made for StyleStar is called ChedSSF. In this server, ChedSSF will often be called just “Ched”.
+
+> **See also** [[EN: How to use ChedSSF]]
 
 ## How to install
 1. Download a StyleStar archive from #releases in the Discord server: https://discord.gg/sZ2jJKE
