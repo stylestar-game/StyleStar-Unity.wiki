@@ -39,6 +39,8 @@ The type of Hold where its body slopes laterally.
 
 A horizontal bend in the middle or the end of a Hold’s body. Quickly slide your foot in the indicated direction at the right time.
 
+In Ched, there are two types of Skids: Simple and Complex. Using Complex Skids, you can place a Skid directly following a Slide.
+
 ### Down
 
 The note that looks like a yellow arch. Push your center of gravity downward at the right time.
