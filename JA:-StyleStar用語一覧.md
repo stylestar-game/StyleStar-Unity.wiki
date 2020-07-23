@@ -101,3 +101,5 @@ StyleStarでは次のような形になる。
 ### Style Level（スタイルレベル）
 
 譜面の難しさ。SL1からSL15まであり、そのうちSL1～9はDANCERUSHのLv1～9相当、SL10～15はDANCERUSHのLv10相当。
+
+![](https://cdn.discordapp.com/attachments/577901638614908959/735716956052914176/StyleLevel.png)
