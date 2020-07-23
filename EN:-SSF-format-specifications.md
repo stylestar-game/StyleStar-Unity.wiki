@@ -107,18 +107,18 @@ where:
 Simple Skid Waypoints and Simple Skid Ends take only the ending lane and note width, and assume the starting lane and note width is the same as the last defined lane and note width.
 
 ### List of note classes
-0 = Left Step
-1 = Right Step
-2 = Jump
-3 = Down
-4 = Left Hold/Slide Start
-5 = Right Hold/Slide Start
-6 = Slide Waypoint (side determined by matching ID)
-7 = Hold/Slide End (side determined by matching ID)
-8 = Simple Skid Waypoint (side determined by matching ID)
-9 = Complex Skid Waypoint (side determined by matching ID)
-A = Simple Skid End (side determined by matching ID)
-B = Complex Skid End (side determined by matching ID)
+* 0 = Left Step
+* 1 = Right Step
+* 2 = Jump
+* 3 = Down
+* 4 = Left Hold/Slide Start
+* 5 = Right Hold/Slide Start
+* 6 = Slide Waypoint (side determined by matching ID)
+* 7 = Hold/Slide End (side determined by matching ID)
+* 8 = Simple Skid Waypoint (side determined by matching ID)
+* 9 = Complex Skid Waypoint (side determined by matching ID)
+* A = Simple Skid End (side determined by matching ID)
+* B = Complex Skid End (side determined by matching ID)
 
 ## Sample
 ### Taps
