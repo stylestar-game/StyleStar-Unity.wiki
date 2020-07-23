@@ -28,3 +28,5 @@ Ched is a chart editor for Chunithm style charts, and the modification thereof m
 
 ## **How do I get song data?**
 Currently, they are distributed in the #chart-creation channel of the Discord server.
+
+> **See also:** [[EN: Making your own charts]]
