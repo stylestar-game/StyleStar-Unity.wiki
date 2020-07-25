@@ -18,12 +18,14 @@ There are a maximum of 3 difficulty slots:
     * Max density of 1 note per beat. (Count two simultaneous steps or hold heads as 1 note.)
     * Max simultaneous press is 1 note on each foot + Down or Jump. Do not place a Step and Skid at the same time.
     * Max quantization is 4ths. 8ths and 12ths are allowed sparingly, but must consider density.
+    * The first Step or Hold Head must occur after at least one measure of music.
 2. **Normal**
     * SL4 through SL10 inclusive.
     * RM, SB, and TS must last no longer than 8 beats.
     * Max density is 2 notes per beat.
     * Max simultaneous press is 1 note on each foot + Down or Jump.
     * Max quantization is 8ths. 12ths and 16ths are allowed sparingly, but must consider the music.
+    * The first Step or Hold Head must occur after at least one measure of music.
 3. **Hard**
     * SL9 or above.
     * All patterns allowed.
