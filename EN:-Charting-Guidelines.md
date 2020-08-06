@@ -36,10 +36,13 @@ There are a maximum of 3 difficulty slots:
 ### Style Level specific guidelines
 
 95% of resizable notes (steps, hold heads, hold waypoints) should be this size:
+
 * SL 1 ~ 3: max 8, min 6 lanes
 * SL 4 ~ 7: max 7, min 5 lanes
 * SL 8 ~ 12: max 6, min 4 lanes
 * SL 13 ~ 15: max 16, min 3 lanes
+
+However, hold waypoints that do not affect judgment are exempt from this rule.
 
 > **See also** [[EN: StyleStar Glossary]]
 
